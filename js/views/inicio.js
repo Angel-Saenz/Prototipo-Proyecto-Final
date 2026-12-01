@@ -27,16 +27,16 @@ export function renderInicio(container, state, ctx) {
     <div class="grid-3">
       <article class="card">
         <span class="metric-label">Captura con retraso (ene–oct 2026)</span>
-        <strong class="metric-value tabular">77.2%</strong>
+        <strong class="metric-value tabular">87.3%</strong>
         <p class="metric-desc">
-          De los 22,210 movimientos importados al ERP entra con ≥ 1 día de atraso; en el sitio de Saldos alcanza 80.0% (máximo medido: 38 días).
+          De los 22,210 movimientos importados al ERP entra con ≥ 1 día de atraso; en el sitio de Saldos alcanza 88% (máximo medido: 38 días).
         </p>
       </article>
       <article class="card">
         <span class="metric-label">Conciliación 100% manual</span>
         <strong class="metric-value tabular">21,689</strong>
         <p class="metric-desc">
-          Partidas conciliadas a mano por 25 usuarios de CxC; el 25.1% tarda más de 7 días en quedar conciliado.
+          Partidas conciliadas a mano por 25 usuarios de CxC; el 25.2% tarda más de 7 días en quedar conciliado.
         </p>
       </article>
       <article class="card">
@@ -115,7 +115,7 @@ export function renderInicio(container, state, ctx) {
           <tbody>
             <tr>
               <td><strong>1. Tiempo de ciclo</strong></td>
-              <td>77.2% de los movimientos entra al ERP con ≥ 1 día de atraso; 25.1% tarda &gt; 7 días en conciliarse.</td>
+              <td>87.3% de los movimientos entra al ERP con ≥ 1 día de atraso; 25.2% tarda &gt; 7 días en conciliarse.</td>
               <td>Carga matutina antes de las 9:30 AM (meta ≤ 15% desfase) y conciliación automática del ~80% al cierre del corte.</td>
             </tr>
             <tr>
@@ -136,7 +136,7 @@ export function renderInicio(container, state, ctx) {
             <tr>
               <td><strong>5. Visibilidad para decidir</strong></td>
               <td>Sin semáforo oportuno de cuentas faltantes ni tablero diario unificado para Tesorería y Dirección.</td>
-              <td>Semáforo de 35 cuentas con alerta 9:30 (Banorte primero) y tablero ejecutivo (en producción Power BI) con 6 KPIs y alertas.</td>
+              <td>Semáforo de 35 cuentas con alerta 9:30 (Banorte primero) y tablero ejecutivo (previsto en Power BI) con 6 KPIs y alertas.</td>
             </tr>
           </tbody>
         </table>

@@ -171,7 +171,7 @@ export const VISTAS_META = [
     id: "tablero",
     numero: "6",
     nombreCorto: "Tablero ejecutivo",
-    titulo: "Tablero ejecutivo de liquidez y KPIs (en producción, Power BI)",
+    titulo: "Tablero ejecutivo de liquidez y KPIs (prototipo de la vista en Power BI)",
     punto: "Demuestra A6: seguimiento de los 6 KPIs, proyección del piloto y simulación de escenarios críticos.",
   },
   {

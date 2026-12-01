@@ -1,5 +1,5 @@
 /**
- * Pantalla 6: Tablero ejecutivo (A6; en producción, Power BI).
+ * Pantalla 6: Tablero ejecutivo (A6; prototipo de la vista en Power BI).
  * Roles permitidos: Finanzas / Dirección y Sistemas (S-01).
  */
 
